@@ -1,0 +1,70 @@
+# Runtime output directories (keep structure, ignore content)
+violations/screenshots/
+violations/videos/
+violations/violation_log.json
+violations/violation_report.csv
+violations/violation_report_*.json
+violations/violation_summary_*.csv
+
+# Log files
+logs/*.log
+logs/violation_report_*.json
+logs/violation_summary_*.csv
+
+# Runtime generated files
+player_registry.json
+final_performance_report.json
+system_validation_results.json
+config.json
+
+# Model weights (large binary files)
+models/*.pth
+yolov8n.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.temp

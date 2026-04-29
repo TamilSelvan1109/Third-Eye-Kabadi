@@ -1,0 +1,11 @@
+opencv-python==4.8.1.78
+ultralytics>=8.4.14
+mediapipe==0.10.9
+numpy==1.26.4
+torch>=2.0.0
+torchvision>=0.15.0
+scipy>=1.11.0
+pygame>=2.5.0
+pillow>=9.0.0
+pandas>=1.5.0
+openpyxl>=3.0.0
